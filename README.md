@@ -1,31 +1,25 @@
-Hi there 👋, I'm Noorulhuda!
-🔍 About Me
+Hi 👋 I'm Noorulhuda
 
-🎓 Computer Science graduate with a strong foundation in technology and problem-solving, now starting my professional career as a Trainee Officer at Askari Bank (NextFin Analysts Batch).
+🎓 Computer Science Graduate
+💼 Data Analyst | Treasury Division
 
-💼 Currently placed in the Treasury Division, where I’m gaining hands-on exposure to money market operations, FX settlements, reconciliation, and reporting.
+Currently working in the Treasury Division of a bank, where I am primarily involved in Nostro reconciliation — identifying discrepancies, rectifying entries, matching balances, and ensuring accuracy across accounts. I also prepare reports to track and resolve outstanding items efficiently.
 
-💡 Passionate about bridging finance and technology — applying my skills in data analysis, automation, and quality assurance to support smarter financial operations.
+💡 I bring a detail-oriented and analytical approach to my work, focusing on accuracy, consistency, and process improvement.
 
-🌟 Goal: Grow as a finance-tech professional, mastering treasury operations while keeping a strong edge in data and technology.
+⚡ Focus: Reconciliation | Error identification | Reporting
 
-🔧 Technologies & Tools
+🔧 Tools: Excel • Power BI • Git • GitHub • VS Code
 
-Core Training: Excel | SQL | Python | Power BI
+📊 Skills:
 
-Banking & Finance Exposure: Treasury Operations | FX & Money Market | RTGS | Reconciliation
+Reconciliation & balance matching
+Entry rectification & discrepancy handling
+Reporting & tracking
+Dashboarding (Power BI, Excel)
+Manual testing & test case design
 
-Dev & QA Tools: Git | GitHub | Postman | VS Code
-
-🛠️ Skills
-
-Data Analytics: Dashboards (Power BI), Advanced Excel, SQL
-
-Treasury & Banking: Back-office operations, settlements, reconciliation
-
-Software QA: Test case writing, manual testing
-
-Programming: Python for automation & data handling
+🚀 Goal: Grow as a finance-tech professional by combining analytical thinking with a strong understanding of treasury processes
 
 🌐 Connect with Me
 
