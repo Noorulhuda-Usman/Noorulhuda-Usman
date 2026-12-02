@@ -1,28 +1,47 @@
-Hi 👋 I'm Noorulhuda
+# Hi 👋 I'm Noorulhuda Usman
 
-🎓 Computer Science Graduate
-💼 Data Analyst | Treasury Division
+🎓 **Computer Science Graduate**  
+💼 **Data Analyst | Treasury Division | Banking & Finance**
 
-Currently working in the Treasury Division of a bank, where I am primarily involved in Nostro reconciliation — identifying discrepancies, rectifying entries, matching balances, and ensuring accuracy across accounts. I also prepare reports to track and resolve outstanding items efficiently.
+I'm currently working in the Treasury Division of a bank, gaining practical experience across treasury operations, reconciliation, and money market settlements.
 
-💡 I bring a detail-oriented and analytical approach to my work, focusing on accuracy, consistency, and process improvement.
+My experience includes Nostro reconciliation, Islamic Money Market Settlement, transaction processing, discrepancy identification, and operational reporting. I also work with different banking systems and Excel-based reporting formats to support accuracy and smooth daily operations.
 
-⚡ Focus: Reconciliation | Error identification | Reporting
+💡 **Professional Interests**
 
-🔧 Tools: Excel • Power BI • Git • GitHub • VS Code
+- Treasury Operations & Banking
+- Financial Data & Reporting
+- Reconciliation & Process Improvement
+- Finance Technology (FinTech)
+- Business Intelligence & Data Analytics
 
-📊 Skills:
+📊 **Skills & Experience**
 
-Reconciliation & balance matching
-Entry rectification & discrepancy handling
-Reporting & tracking
-Dashboarding (Power BI, Excel)
-Manual testing & test case design
+- Treasury Operations & Settlement
+- Nostro Reconciliation & Balance Matching
+- Transaction Processing & Discrepancy Resolution
+- Operational Reporting & Data Compilation
+- Excel-based Reporting
+- Basic Power BI
+- Manual Software Testing & Documentation
 
-🚀 Goal: Grow as a finance-tech professional by combining analytical thinking with a strong understanding of treasury processes
+🔧 **Tools & Technologies**
 
-🌐 Connect with Me
+- Microsoft Excel
+- Microsoft Power BI
+- Git & GitHub
+- VS Code
+- Microsoft Office
 
-📈 GitHub Stats
+🚀 **Career Goal**
 
-<div align="center"> <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=noorulhuda-usman&show_icons=true&theme=dark" width="50%" /> <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=noorulhuda-usman&layout=compact&theme=dark" width="42%" /> </div>
+To grow at the intersection of banking and technology by combining my Computer Science background with practical treasury experience, analytical thinking, and an interest in financial technology.
+
+🌐 **Let's Connect**
+
+📈 **GitHub Statistics**
+
+<div align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=noorulhuda-usman&show_icons=true&theme=dark" width="50%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=noorulhuda-usman&layout=compact&theme=dark" width="42%" />
+</div>
